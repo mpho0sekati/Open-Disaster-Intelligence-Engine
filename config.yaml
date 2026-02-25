@@ -1,0 +1,19 @@
+﻿# ODIE Configuration
+
+api:
+  usgs:
+    base_url: "https://earthquake.usgs.gov/fdsnws/event/1/query"
+    default_days: 7
+    timeout: 30
+
+database:
+  path: "data/disasters.db"
+
+logging:
+  level: "INFO"
+  file: "logs/odie.log"
+
+analysis:
+  risk_weights:
+    magnitude: 0.7
+    frequency: 0.3
